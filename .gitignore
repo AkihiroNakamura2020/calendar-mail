@@ -1,0 +1,10 @@
+# Google のログイン用の鍵（絶対に公開しない）
+credentials.json
+token.json
+# 自動で作られるファイル
+__pycache__/
+.DS_Store
+# 人に見せたくない設定（見本は settings_sample.json）
+settings.json
+# 自分の Mac 用の予約ファイル（パスが入っている）
+launchd/
